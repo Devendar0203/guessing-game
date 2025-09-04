@@ -9,3 +9,4 @@ This project is a simple Bash guessing game.
 ```bash
 bash guessinggame.sh
 ```
+
